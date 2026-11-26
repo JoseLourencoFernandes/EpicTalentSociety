@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Habitar+ Investment Atlas</title>
+<style>
+  :root{--bg:#fcfcfb;--ink:#0b0b0b;--ink2:#52514e;--line:#e4e3df;--blue:#2a78d6;--aqua:#14966a;--orange:#d9561f;--card:#f3f2ef}
+  @media (prefers-color-scheme:dark){:root{--bg:#1a1a19;--ink:#f0efec;--ink2:#c3c2b7;--line:#3a3937;--blue:#3987e5;--aqua:#199e70;--orange:#d95926;--card:#242423}}
+  *{box-sizing:border-box;margin:0}
+  html,body{height:100%;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  .slide{display:none;height:100vh;padding:6vh 7vw;flex-direction:column;justify-content:center;gap:3vh}
+  .slide.on{display:flex}
+  .kicker{font-size:clamp(14px,1.6vw,20px);letter-spacing:.12em;text-transform:uppercase;color:var(--blue);font-weight:600}
+  h1{font-size:clamp(36px,6vw,80px);line-height:1.05;letter-spacing:-.02em}
+  h2{font-size:clamp(28px,4vw,52px);line-height:1.1;letter-spacing:-.01em}
+  p,li{font-size:clamp(17px,2vw,26px);line-height:1.45;color:var(--ink2)}
+  b,strong{color:var(--ink)}
+  ul{padding-left:1.2em;display:grid;gap:1.2vh}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw}
+  .card{background:var(--card);border-radius:14px;padding:2.4vh 1.6vw;border-top:5px solid var(--blue)}
+  .card h3{font-size:clamp(18px,2vw,26px);margin-bottom:1vh}
+  .card p{font-size:clamp(14px,1.45vw,19px)}
+  table{border-collapse:collapse;width:100%;font-size:clamp(15px,1.8vw,24px)}
+  th,td{text-align:left;padding:1.4vh 1vw;border-bottom:1px solid var(--line)}
+  th{color:var(--ink2);font-weight:500;font-size:.8em;text-transform:uppercase;letter-spacing:.06em}
+  .best{color:var(--blue);font-weight:700}.alt{color:var(--aqua);font-weight:700}.avoid{color:var(--orange);font-weight:700}
+  .card dl{display:grid;gap:1.1vh}
+  .card dt{font-size:clamp(13px,1.35vw,18px);color:var(--ink)}
+  .card dd{font-size:clamp(11px,1.1vw,15px);color:var(--ink2);font-family:ui-monospace,Menlo,Consolas,monospace;margin:0}
+  .how{font-size:clamp(13px,1.4vw,18px)}
+  .big{font-size:clamp(48px,8vw,120px);font-weight:800;color:var(--blue);line-height:1}
+  .row{display:flex;gap:4vw;align-items:center;flex-wrap:wrap}
+  .pill{display:inline-block;padding:.2em .7em;border-radius:999px;background:var(--card);font-size:.85em;color:var(--ink)}
+  .foot{position:fixed;bottom:2.5vh;right:3vw;font-size:14px;color:var(--ink2)}
+  .bar{position:fixed;left:0;bottom:0;height:4px;background:var(--blue);transition:width .3s}
+  @media (max-width:700px){.grid{grid-template-columns:1fr}.slide{padding:5vh 16px}}
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section class="slide on">
+  <div class="kicker">Habitar+ Investment Atlas</div>
+  <h1>Onde construir,<br>onde reabilitar<br>e onde não ir.</h1>
+  <p>308 municípios · 9 quadros PORDATA · 3 cenários · 1 recomendação</p>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+  <div class="kicker">Os dados</div>
+  <h2>Não há população, preços nem rendas.<br>Normalizámos tudo por 1000 casas.</h2>
+  <ul>
+    <li><b>Limpeza validada:</b> a soma dos 308 municípios bate certo com o total de Portugal.</li>
+    <li><b>Médias 2018–2022</b> para tirar o ruído dos concelhos pequenos.</li>
+    <li><b>Percentis 0–100</b> para comparar pessoas, edifícios e índices na mesma escala.</li>
+    <li>Indicador-chave: <b>défice</b> = procura (saldo ÷ 2,5 pessoas por casa) − edifícios concluídos.</li>
+  </ul>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <div class="kicker">Três perguntas, três critérios</div>
+  <p class="how">Todos os valores são <b>por 1000 alojamentos</b>, <b>média 2018–2022</b>, convertidos em <b>percentil 0–100</b>. Score = soma ponderada dos percentis (↓ = usa-se 100 − percentil).</p>
+  <div class="grid">
+    <div class="card"><h3>A · Falta agora</h3><dl>
+      <dt>Défice ↑ <b>50%</b></dt><dd>saldo total ÷ 2,5 − edifícios concluídos</dd>
+      <dt>Pouca oferta ↓ <b>25%</b></dt><dd>edifícios concluídos</dd>
+      <dt>Pouca obra a caminho ↓ <b>25%</b></dt><dd>edifícios licenciados</dd>
+    </dl></div>
+    <div class="card" style="border-color:var(--aqua)"><h3>B · Procura futura</h3><dl>
+      <dt>Aceleração migratória ↑ <b>35%</b></dt><dd>saldo migratório 2018–22 − 2013–17</dd>
+      <dt>Estrangeiros ↑ <b>30%</b></dt><dd>residentes estrangeiros, Δ% 2017→2022</dd>
+      <dt>Licenciamento vs procura ↓ <b>20%</b></dt><dd>licenciados − saldo migratório ÷ 2,5</dd>
+      <dt>Saldo migratório ↑ <b>15%</b></dt><dd>entradas − saídas</dd>
+    </dl></div>
+    <div class="card" style="border-color:var(--orange)"><h3>C · Retorno</h3><dl>
+      <dt>Poder de compra ↑ <b>35%</b></dt><dd>índice INE, PT = 100 (2021)</dd>
+      <dt>Crescimento ↑ <b>25%</b></dt><dd>saldo total (natural + migratório)</dd>
+      <dt>Mercado ↑ <b>20%</b></dt><dd>n.º de alojamentos (liquidez)</dd>
+      <dt>Défice ↑ 10% · Concorrência ↓ 10%</dt><dd>défice (como em A) · licenças de obra nova</dd>
+    </dl></div>
+  </div>
+  <p class="how">Filtros: ≥ 5000 alojamentos · B: saldo migratório &gt; 0 · C: poder de compra ≥ 75 e população a crescer. <b>Evitar</b> = o pior entre os 25% maiores municípios.</p>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <div class="kicker">Resultados</div>
+  <table>
+    <tr><th>Cenário</th><th>Melhor</th><th>Alternativa</th><th>Evitar</th></tr>
+    <tr><td>A · Falta agora</td><td class="best">Odemira</td><td class="alt">Portimão</td><td class="avoid">Ponte de Lima</td></tr>
+    <tr><td>B · Procura futura</td><td class="best">Entroncamento</td><td class="alt">S. João da Madeira</td><td class="avoid">Évora</td></tr>
+    <tr><td>C · Retorno</td><td class="best">Porto</td><td class="alt">Albufeira</td><td class="avoid">Marco de Canaveses</td></tr>
+  </table>
+  <p>Cada critério escolhe vencedores diferentes: <b>falta atual</b> → periferias agrícolas e turísticas · <b>procura futura</b> → cidades médias a acelerar · <b>retorno</b> → grandes mercados.</p>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+  <div class="kicker">Recomendação</div>
+  <h2>Seguir o Cenário A.<br>Começar por <span style="color:var(--blue)">Odemira</span>, a <u>construir</u>.</h2>
+  <div class="row">
+    <div><div class="big">+42</div><p>residentes por 1000 casas/ano</p></div>
+    <div><div class="big" style="color:var(--orange)">0,7</div><p>edifícios concluídos por 1000 casas</p></div>
+  </div>
+  <ul>
+    <li><b>2.ª fase: São João da Madeira</b>, o único município no top 10 dos três cenários.</li>
+    <li><b>Lisboa e Porto: reabilitar.</b> Não crescem, ou a reabilitação já domina as licenças.</li>
+  </ul>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <div class="kicker">Dashboard</div>
+  <h2>Explorável, transparente e testável.</h2>
+  <ul>
+    <li><span class="pill">Seletor de cenário</span> <span class="pill">Vista cidadão / investidor</span> <span class="pill">Sliders de pesos</span></li>
+    <li>Mais e menos prioritários · procura vs oferta · ficha de cada município</li>
+    <li><b>Limitações assumidas:</b> obras contam edifícios e não fogos; 2,5 pessoas por casa é um pressuposto; não há dados de preços.</li>
+  </ul>
+  <p style="margin-top:2vh"><b>→ Demo:</b> <code>streamlit run app.py</code></p>
+</section>
+
+<div class="foot" id="n"></div><div class="bar" id="bar"></div>
+<script>
+  const s=[...document.querySelectorAll('.slide')];let i=0;
+  const show=k=>{i=Math.max(0,Math.min(s.length-1,k));s.forEach((e,j)=>e.classList.toggle('on',j===i));
+    document.getElementById('n').textContent=(i+1)+' / '+s.length;document.getElementById('bar').style.width=((i+1)/s.length*100)+'%'};
+  addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key))show(i+1);if(['ArrowLeft','PageUp'].includes(e.key))show(i-1)});
+  addEventListener('click',e=>show(e.clientX>innerWidth/3?i+1:i-1));
+  show(0);
+</script>
+</body>
+</html>

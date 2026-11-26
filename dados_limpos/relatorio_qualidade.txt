@@ -1,0 +1,12 @@
+concluidos           nível=Município territórios=308 anos=1995–2022 (16) categorias= 3 nulos=   0 flags={} quebras_série=[]
+licenciados          nível=Município territórios=308 anos=1995–2022 (16) categorias= 3 nulos=   0 flags={} quebras_série=[]
+alojamentos          nível=Município territórios=308 anos=2001–2021 (14) categorias= 1 nulos=   0 flags={} quebras_série=[]
+densidade            nível=Município territórios=308 anos=2001–2022 (15) categorias= 1 nulos=   0 flags={} quebras_série=[]
+saldos               nível=Município territórios=308 anos=2001–2022 (15) categorias= 3 nulos=   0 flags={} quebras_série=[]
+estrangeiros         nível=Município territórios=308 anos=2008–2022 (15) categorias=21 nulos=   0 flags={} quebras_série=[]
+poder_compra         nível=Município territórios=308 anos=1993–2021 (11) categorias= 1 nulos=   0 flags={} quebras_série=[]
+dimensao_agregado    nível=NUTS II   territórios=  7 anos=1992–2021 (15) categorias= 1 nulos=   0 flags={} quebras_série=[2001, 2011, 2021]
+escolaridade         nível=NUTS II   territórios=  7 anos=1998–2022 (16) categorias= 7 nulos=   0 flags={} quebras_série=[2011]
+
+Municípios únicos no painel: 308 (esperado 308)
+Nomes repetidos em regiões diferentes: []
